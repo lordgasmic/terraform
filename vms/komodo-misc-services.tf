@@ -8,7 +8,7 @@ resource "proxmox_virtual_environment_vm" "komodo-misc-services" {
     cores = 4
     type  = "host"
   }
-  memory { dedicated = 8192 }
+  memory { dedicated = 16384 }
   disk {
     datastore_id = "datastore"
     file_id      = "local:import/debian-13-generic-amd64-20260413-2447.qcow2"
